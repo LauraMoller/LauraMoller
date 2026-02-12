@@ -2,7 +2,7 @@
 
 **`Estudante de Ciência da Computação`**
 
-Me chamo Laura Möller, tenho 19 anos e sou de Santa Catarina (Brasil). Atualmente, curso Ciência da Computação na Universidade Regional de Blumenau, tendo iniciando em 2024/1. Ademais, estou atuando como monitora para as turmas de computação e também finalizei recentemente uma bolsa de pesquisa chamada "Simulação de Conflitos Sociais em Sala de Aula com Agentes Baseados em Large Language Models" oferecida pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq). Se desejar, você pode entrar em contato comigo via [LinkedIn](www.linkedin.com/in/laura-soares-möller-6612182b5) ou [email](mollersoareslaura@gmail.com). 
+Me chamo Laura Möller, tenho 20 anos e sou de Santa Catarina (Brasil). Atualmente, curso Ciência da Computação na Universidade Regional de Blumenau, tendo iniciando em 2024/1. Ademais, estou atuando como monitora para as turmas de computação e também finalizei recentemente uma bolsa de pesquisa chamada "Simulação de Conflitos Sociais em Sala de Aula com Agentes Baseados em Large Language Models" oferecida pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq). Se desejar, você pode entrar em contato comigo via [LinkedIn](www.linkedin.com/in/laura-soares-möller-6612182b5) ou [email](mollersoareslaura@gmail.com). 
 
 <p align="left">
     <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
